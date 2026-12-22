@@ -14,7 +14,7 @@ A bit of tutorial on how to download and run the file:
 Option 1: Use Git:
 Just use this in your terminal:
 ```bash
-git clone https://github.com/Nicko227/P.O.R.N.I.G.M.A.git 
+git clone https://github.com/Nicko227/P.O.R.N.I.G.M.A.git
 
 cd P.O.R.N.I.G.M.A.
 python3 pornigma.py
